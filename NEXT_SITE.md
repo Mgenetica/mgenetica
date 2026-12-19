@@ -1,6 +1,3 @@
-## Status (2026-11-06)
+## Status (2026-12-18)
 
-Próximo bloco `public-blog-verification`. Conferir a implantação do artigo Quarto de Milha.
-
-## Artigo Quarto de Milha — 2026-11-06
-Texto baseado em Avila et al. (2018), conferido no PDF original. Capa ilustrativa com crédito de IA, metadados e publicação autorizada. Validar implantação e URL pública.
+Próximo bloco `public-blog-verification`. Conferir o artigo-piloto sobre a velocidade dos cavalos de corrida no domínio público e recolher os ajustes editoriais antes de iniciar o fluxo diário.

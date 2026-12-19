@@ -1,0 +1,111 @@
+{
+  "slug": "velocidade-cavalos-corrida-genetica",
+  "status": "published",
+  "category": "Genética equina",
+  "title": "Os cavalos de corrida estão ficando mais rápidos?",
+  "summary": "Um estudo com quase 77 mil cavalos Puro-Sangue Inglês identificou ganho genético de velocidade nas pistas britânicas. O avanço foi pequeno e variou conforme a distância.",
+  "seoDescription": "Estudo com quase 77 mil cavalos Puro-Sangue Inglês mostra que o ganho genético de velocidade foi pequeno e variou conforme a distância da prova.",
+  "date": "2026-12-18",
+  "readingMinutes": 4,
+  "author": "MGenética",
+  "takeaway": "O potencial genético para velocidade aumentou lentamente, sobretudo nas corridas curtas. Isso não significa que cada cavalo tenha ficado mais rápido a cada ano.",
+  "introduction": [
+    {
+      "type": "paragraph",
+      "text": "Um cavalo pode baixar seu tempo na pista sem que tenha havido nenhuma mudança genética entre gerações. Treinamento, condições do terreno e até a forma de montar influenciam o resultado. Por outro lado, um ganho genético pequeno pode passar despercebido se olharmos apenas para o cronômetro. Como separar essas duas coisas?"
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-que-os-pesquisadores-fizeram",
+      "title": "O que os pesquisadores fizeram",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Patrick Sharman e Alastair Wilson analisaram **692.534 registros de tempo de 76.960 cavalos**, em corridas disputadas entre 1997 e 2014 na Grã-Bretanha. Eram provas sem obstáculos, em pistas de grama. Um mesmo cavalo podia contribuir com vários registros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Os pesquisadores cruzaram os resultados das corridas com o pedigree dos animais. O modelo levou em conta fatores como idade, sexo, treinador e as condições das provas. Os autores então compararam a média do mérito genético estimado dos cavalos por ano de nascimento. Assim, puderam perguntar se os animais nascidos mais recentemente tinham, em média, maior potencial genético para correr mais rápido."
+        }
+      ]
+    },
+    {
+      "id": "o-ganho-existiu-mas-foi-pequeno",
+      "title": "O ganho existiu, mas foi pequeno",
+      "blocks": [
+        {
+          "type": "list",
+          "text": "- **Curta:** 12,4% de herdabilidade e 0,05% de ganho genético por ano.\n- **Média:** 12,2% de herdabilidade e 0,04% de ganho genético por ano.\n- **Longa:** 7,4% de herdabilidade e 0,006% de ganho genético por ano."
+        },
+        {
+          "type": "paragraph",
+          "text": "O ganho anual é expresso em relação à velocidade média de 1997 em cada categoria."
+        },
+        {
+          "type": "paragraph",
+          "text": "A **herdabilidade** responde a uma pergunta sobre as diferenças entre os cavalos: que parcela da variação de velocidade, naquela população e naquelas condições, o modelo atribui aos efeitos genéticos aditivos, relevantes para a seleção? Os 12,4% nas provas curtas não querem dizer que 12,4% da velocidade de um cavalo venha dos genes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Já o **ganho genético anual** mede quanto o potencial genético médio mudou entre anos de nascimento. Por isso, 0,05% ao ano nas provas curtas não quer dizer que cada cavalo tenha ficado 0,05% mais rápido a cada ano que correu."
+        }
+      ]
+    },
+    {
+      "id": "por-que-o-progresso-foi-tao-lento",
+      "title": "Por que o progresso foi tão lento?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os autores destacaram duas explicações possíveis: a herdabilidade baixa e o intervalo longo entre gerações. Mesmo quando a seleção favorece animais rápidos, leva tempo para que seus descendentes substituam parte da geração anterior. O estudo também sugere que a seleção voltada especificamente à velocidade pode ter sido menos intensa do que se imaginava, sobretudo nas provas longas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Há outra implicação para a seleção: o potencial genético para velocidade em provas curtas e longas não anda necessariamente junto. Um animal que se destaca nos tiros curtos não é, por isso só, a melhor escolha para produzir corredores de longa distância."
+        }
+      ]
+    },
+    {
+      "id": "o-que-fica-para-o-criador",
+      "title": "O que fica para o criador",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O tempo de corrida diz o que o cavalo conseguiu fazer naquela prova. A avaliação genética ajuda a responder outra pergunta: o que ele tende a transmitir aos descendentes? Para escolher reprodutores, vale combinar os resultados nas pistas com informações de parentes e descendentes, considerando a distância que se quer priorizar."
+        }
+      ]
+    },
+    {
+      "id": "referencia",
+      "title": "Referência científica",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sharman, P. e Wilson, A. J. (2023). [Genetic improvement of speed across distance categories in thoroughbred racehorses in Great Britain](https://doi.org/10.1038/s41437-023-00623-8). *Heredity*, 131, 79–85."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sharman P e Wilson AJ (2023). Genetic improvement of speed across distance categories in thoroughbred racehorses in Great Britain. Heredity, 131, 79–85.",
+      "url": "https://doi.org/10.1038/s41437-023-00623-8"
+    }
+  ],
+  "tags": [
+    "Puro-Sangue Inglês",
+    "genética equina",
+    "herdabilidade",
+    "ganho genético",
+    "corridas"
+  ],
+  "cover": {
+    "src": "blog/covers/velocidade-cavalos-corrida-genetica.webp",
+    "width": 1672,
+    "height": 941,
+    "alt": "Aquarela de três cavalos com jóqueis em uma corrida sobre grama.",
+    "credit": "Ilustração gerada por inteligência artificial para o MGenética.",
+    "caption": "Imagem ilustrativa. Os animais retratados não fazem parte da amostra do estudo."
+  }
+}
